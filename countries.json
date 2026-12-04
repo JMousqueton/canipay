@@ -75,8 +75,20 @@
     "name": "United Kingdom",
     "iso2": "GB",
     "status": "complicated",
-    "info": "No blanket ban on ransom payments. In July 2025 the government proposed banning ransomware payments by public sector bodies (NHS, local councils, schools) and operators of critical national infrastructure (CNI), plus a 'payment prevention' pre-notification regime for other organisations. However, as the implementing vehicle — the Cyber Security and Resilience Bill — passed the House of Commons on 25 June 2026 and moved to the House of Lords, it did NOT include the ransomware payment ban or the pre-payment notification mechanism; those measures were dropped from the Bill during its passage. The Bill instead focuses on expanding NIS-style incident reporting duties (24-hour initial notification) to managed service providers, data centres, and other designated critical suppliers, with fines up to GBP 17 million or 4% of global turnover. A separate, standalone ransomware payment ban remains possible but is not currently in force or scheduled. Pre-existing exposure remains: under s15(3) and s17 of the Terrorism Act 2000, a party is liable if they knew or had reasonable cause to suspect funds would be used for terrorism, plus OFSI sanctions obligations. HMG does not condone making ransomware payments.",
+    "info": "No blanket ban on ransom payments yet, but one is coming for the public sector. On 3 December 2026 the government announced a first-of-its-kind ban on ransomware payments by public sector bodies (including NHS hospitals, schools and local councils) and operators of critical national infrastructure (CNI), from power stations to transport hubs. Reports say the ban also covers data-only extortion and that breaches will bring sanctions, including fines. Medium and large private businesses will have to report ransomware attacks to the government. Other organisations are encouraged to report voluntarily. Private companies outside the ban are not prohibited from paying. The measures will be taken forward in the National Security Bill (announced in the King's Speech) as part of the National Cyber Action Plan. They are NOT yet in force: no commencement date, reporting deadline or penalty amounts have been published. The announcement comes with GBP 90 million to help SMEs access NCSC services. This follows the July 2025 proposal, whose ban and pre-payment notification measures were left out of the Cyber Security and Resilience Bill. That Bill instead extends NIS-style incident reporting (24-hour initial notification) to managed service providers, data centres and designated critical suppliers, with fines up to GBP 17 million or 4% of global turnover. Pre-existing exposure remains: under s15(3) and s17 of the Terrorism Act 2000, a party is liable if they knew or had reasonable cause to suspect funds would be used for terrorism, plus OFSI sanctions obligations. HMG does not condone making ransomware payments.",
     "citations": [
+      {
+        "label": "GOV.UK — First-of-its-kind ransomware payment ban (3 Dec 2026)",
+        "url": "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban"
+      },
+      {
+        "label": "The Hacker News — UK ransomware payment ban for hospitals, schools & CNI (Dec 2026)",
+        "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+      },
+      {
+        "label": "Help Net Security — UK to ban ransomware payments for public sector, CNI (Dec 2026)",
+        "url": "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/"
+      },
       {
         "label": "Infosecurity — UK Confirms Payment Ban (Public Sector & CNI) (Jul 2025 proposal)",
         "url": "https://www.infosecurity-magazine.com/news/uk-ransomware-payment-ban-public/"
